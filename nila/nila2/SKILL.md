@@ -1,9 +1,11 @@
 ---
 name: nila2
-description: Use when a user asks what product to buy for a stated need, wants the best value based on tests, forums, or real-user reviews, or requests quality-aware retail, B2B, or wholesale procurement and compatible alternatives from a link, photo, model, or description. Requires current direct seller offers with fixed prices for ranked results.
+description: Use when a user asks what product to buy for a stated need, wants the best value based on tests, forums, or real-user reviews, or requests quality-aware retail, B2B, or wholesale procurement and compatible alternatives from a link, photo, model, or description. Also use when the user sends a LIST of product links and wants, for each link, the cheapest offer of the same product with proven savings (batch mode, see BATCH-LINKS.md). Requires current direct seller offers with fixed prices for ranked results.
 ---
 
 # Закупка v2
+
+> **Пакетный режим.** Если прислано 2+ ссылок на товары сразу (список, таблица, файл) — сначала прочитать [BATCH-LINKS.md](BATCH-LINKS.md) в этой папке и работать по нему: напротив каждой ссылки самое дешёвое предложение того же товара, ссылка на него и экономия в zł и %. Остальные правила ниже действуют полностью.
 
 ## Результат
 
